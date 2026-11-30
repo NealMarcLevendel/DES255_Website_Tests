@@ -1,4 +1,43 @@
 
+.figures {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.figures .fig {
+    float: none;
+    margin: 0;
+    width: 200px;
+}
+.fig {
+    /* float: right; */
+    width: 200px;
+    margin-left: 15px;
+    margin: 0 0 10px 15px;
+}
+.fig img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.fig figcaption {
+    text-align: center;
+    font-style: italic;
+}
+.navigation {
+    margin: 0 auto;
+    margin-bottom: 0;
+}
+.navigation td {
+    border: none;
+    padding: 0px 20px;
+}
+
+.navigation td + td {
+    border-left: 1px solid black;
+}
 .center {
     min-height: 100vh;
     min-height: 100dvh;
@@ -6,7 +45,8 @@
     place-items: center;
 }
 .fleuron {
-    margin-bottom: 0;
+    margin-top:15px;
+    margin-bottom: 15px;
     text-align:center;
 
     font-family: "EB Garamond", serif;
@@ -19,6 +59,11 @@
     font-size: 16px;
     font-weight: 400;
 }
+.secTitle {
+    text-align: center;
+    font-size: 16px;
+    font-weight: 700;
+}
 th {
     text-align: center;
 }
@@ -27,6 +72,9 @@ body {
     margin: 0 auto;
     padding: 0 20px;
     background-color: #FAF5F2;/*F3F2FA;*/
+}
+.clear {
+    clear: both;
 }
 hr {
     /* max-width: 175px; */
@@ -95,6 +143,7 @@ li.menu {
     word-wrap: break-word;
 }
 .copyright {
+    margin-top: 0;
     text-align:center;
     bottom: 0;
 
