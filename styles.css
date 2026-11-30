@@ -1,90 +1,21 @@
-
-.figures {
-    display: flex;
-    gap: 15px;
-    justify-content: center;
-}
-
-.figures .fig {
-    float: none;
-    margin: 0;
-    width: 200px;
-}
-.fig {
-    /* float: right; */
-    width: 200px;
-    margin-left: 15px;
-    margin: 0 0 10px 15px;
-}
-.fig img {
-    width: 100%;
-    height: auto;
-    display: block;
-}
-
-.fig figcaption {
-    text-align: center;
-    font-style: italic;
-}
-.navigation {
-    margin: 0 auto;
-    margin-bottom: 0;
-}
-.navigation td {
-    border: none;
-    padding: 0px 20px;
-}
-
-.navigation td + td {
-    border-left: 1px solid black;
-}
-.center {
-    min-height: 100vh;
-    min-height: 100dvh;
-    display: grid;
-    place-items: center;
-}
-.fleuron {
-    margin-top:15px;
-    margin-bottom: 15px;
-    text-align:center;
-
-    font-family: "EB Garamond", serif;
-    font-optical-sizing: auto;
-    font-weight: normal;
-    font-style: normal;
-    font-size: 24px;
-}
-.descr {
-    font-size: 16px;
-    font-weight: 400;
-}
-.secTitle {
-    text-align: center;
-    font-size: 16px;
-    font-weight: 700;
-}
-th {
-    text-align: center;
-}
+/* ---------- base ---------- */
 body {
     max-width: 750px;
     margin: 0 auto;
     padding: 0 20px;
     background-color: #FAF5F2;/*F3F2FA;*/
 }
-.clear {
-    clear: both;
-}
-hr {
-    /* max-width: 175px; */
-    border-top: 3px single black;
+a {
+    color: black;
 }
 img {
     display: block;
     margin-left: auto;
     margin-right: auto;
-    /* max-width: 250px; */
+}
+hr {
+    border: 0;
+    border-top: 3px solid black;
 }
 h1 {
     text-align: center;
@@ -95,57 +26,37 @@ h1 {
 }
 h2 {
     margin-top: 0px;
-    /* margin-bottom: 0px; */
     text-align: center;
     font-family: "EB Garamond", serif;
     font-style: italic;
     font-weight: 400;
     font-size: 20px;
-    
 }
-p.data {
+
+/* ---------- text ---------- */
+.secTitle {
+    text-align: center;
+    font-size: 16px;
+    font-weight: 700;
+}
+.descr {
+    font-size: 16px;
+    font-weight: 400;
+}
+.fleuron {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    text-align: center;
+
     font-family: "EB Garamond", serif;
     font-optical-sizing: auto;
     font-weight: normal;
     font-style: normal;
-    font-size: 20px;
-}
-table.menu {
-    /* margin-left: auto;
-    margin-right: auto; */
-    border: 8px ridge rgb(255, 170, 0);
-    background-color: white;
-
-    width:175px;
-    line-height: 2;
-    font-size: 20px;
-    padding-bottom: 5px;
-    
-    font-family: "EB Garamond", serif;
-    font-optical-sizing: auto;
-    font-style: normal;
-    
-    float: left;
-    margin-right: 10px;
-}
-a {
-    color: black;
-    /* font-weight: normal; */
-}
-li.menu {
-    font-weight: normal;
-
-    padding-left:0px;
-    text-align: left;
-    list-style: lower-latin;
-    list-style-position: inside;
-    line-height: 2;
-    word-wrap: break-word;
+    font-size: 24px;
 }
 .copyright {
     margin-top: 0;
-    text-align:center;
-    bottom: 0;
+    text-align: center;
 
     font-family: "EB Garamond", serif;
     font-optical-sizing: auto;
@@ -153,16 +64,85 @@ li.menu {
     font-style: normal;
     font-size: 16px;
 }
-li.no-bullet {
+
+/* ---------- figures (arch_panels) ---------- */
+.figures {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+.fig {
+    width: 300px;
+    margin: 0 0 10px;
+}
+.fig img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.fig figcaption {
     text-align: center;
-    list-style: none;
-    padding-left: 0;
-    margin-left: 0;
+    font-style: italic;
+}
+
+/* ---------- page navigation ---------- */
+.navigation {
+    margin: 0 auto;
+}
+.navigation td {
+    border: none;
+    padding: 0px 20px;
+}
+.navigation td + td {
+    border-left: 1px solid black;
+}
+
+/* ---------- index / menu ---------- */
+.center {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: grid;
+    place-items: center;
+}
+/* overrides the padding/min-height from arch.css */
+.arch {
+    min-height: 0;
+    padding: calc(24*var(--k)) calc(6*var(--k)) calc(46*var(--k));
+}
+.arch > :first-child { margin-top: 0; }
+.arch > :last-child  { margin-bottom: 0; }
+
+table.menu {
+    border: 8px ridge rgb(255, 170, 0);
+    background-color: white;
+
+    width: 175px;
+    line-height: 2;
+    font-size: 20px;
+    padding-bottom: 5px;
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+
+    float: left;
+    margin-right: 10px;
+}
+li.menu {
+    font-weight: normal;
+
+    padding-left: 0px;
+    text-align: left;
+    list-style: lower-latin;
+    list-style-position: inside;
+    line-height: 2;
+    word-wrap: break-word;
 }
 li.menu.selected {
     font-weight: bold;
 
-    padding-left:10px;
+    padding-left: 10px;
     text-align: left;
     list-style: lower-greek;
     list-style-position: inside;
@@ -170,22 +150,22 @@ li.menu.selected {
     word-wrap: break-word;
 }
 li.menu:hover {
-    font-weight:bold;
+    font-weight: bold;
 
     list-style: lower-greek;
-    list-style-position: inside
+    list-style-position: inside;
 }
-.arch {
-  min-height: 0;
-  padding: calc(24*var(--k)) calc(6*var(--k)) calc(46*var(--k));
+li.no-bullet {
+    text-align: center;
+    list-style: none;
+    padding-left: 0;
+    margin-left: 0;
 }
-.arch > :first-child { margin-top: 0; }
-.arch > :last-child  { margin-bottom: 0; }
 
+/* ---------- small screens ---------- */
 @media screen and (max-width: 600px) {
-
     table.menu {
-        float:none;
+        float: none;
         margin-left: auto;
         margin-right: auto;
         margin-bottom: 10px;
@@ -196,6 +176,4 @@ li.menu:hover {
         display: block;
         margin: 0 auto;
     }
-
 }
-
