@@ -36,14 +36,34 @@ h2 {
 
 /* ---------- text ---------- */
 .secTitle {
+    margin-top: 2.5em;
     text-align: center;
-    font-size: 16px;
-    font-weight: 700;
+    font-family: "EB Garamond", serif;
+    font-size: 22px;
+    font-weight: 500;
+    font-variant: small-caps;
 }
 .descr {
     /* text-indent: 2em; */
-    font-size: 16px;
+    font-family: "EB Garamond", serif;
+    font-size: 18px;
     font-weight: 400;
+    line-height: 1.55;
+}
+blockquote.descr {
+    max-width: 600px;
+    margin: 1em auto;
+    padding-left: 1em;
+    border-left: 3px solid black;
+    font-style: italic;
+}
+ul.descr {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+ul.descr li {
+    margin-bottom: 0.5em;
 }
 .fleuron {
     margin-top: 15px;
@@ -76,16 +96,36 @@ h2 {
 }
 .fig {
     width: 300px;
-    margin: 0 0 10px;
+    margin: 0 0 20px;
+}
+.fig.wide {
+    width: 100%;
+    max-width: 560px;
+}
+.titleFig {
+    max-width: 700px;
+    margin: 0 0 20px;
 }
 .fig img {
     width: 100%;
     height: auto;
     display: block;
 }
-.fig figcaption {
+.fig iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    display: block;
+}
+.fig figcaption,
+.titleFig figcaption {
+    margin-top: 6px;
     text-align: center;
-    font-style: italic;
+    font-size: 12px;
+    line-height: 1.35;
+    font-style: normal;
+    color: #666;
+    overflow-wrap: anywhere;
 }
 
 /* ---------- page navigation ---------- */
