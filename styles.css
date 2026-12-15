@@ -98,6 +98,10 @@ ul.descr li {
     width: 300px;
     margin: 0 0 20px;
 }
+.fig.tall {
+    width: 100%;
+    max-width: 400px;
+}
 .fig.wide {
     width: 100%;
     max-width: 560px;
