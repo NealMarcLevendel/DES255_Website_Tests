@@ -13,12 +13,54 @@
     </head>
     <body>
         <h1>Generative Patterns</h1>
-        <h2>patterns on the theme of awe</h2>
+        <h2>patterns on the theme of calm</h2>
         <hr>
 
         <p class="secTitle">Introduction</p>
         <p class="descr">
+            These are a series of generative patterns I made in <a href="https://p5js.org">p5.js</a>. For this assignment, I decided to base my design philosophy on the emotion of <q>calm</q>. Hence, all of these
+            generative patterns move slowly, are round and gentle, and are meant to be satisfying to watch. I found throughout the course of this assignment that code can be a great tool to model repeatable systems.
         </p>
+
+        <p class="objTitle">Generative Pattern 1</p>
+        <div class="figures">
+            <figure class="fig square">
+                <div class="sketch"><iframe src="https://editor.p5js.org/NealMarcLevendel/full/qCedWCr9H" title="Generative Pattern 1 (p5.js sketch)" loading="lazy"></iframe></div>
+                <figcaption>Generative Pattern 1, p5.js sketch</figcaption>
+            </figure>
+        </div>
+        <ul class="descr">
+            <li>A simulation meant to mimic a growing vine.</li>
+            <li>Parameters include velocity, the distance the drawing sprite moves each step, turning radius, the max distance since the last spiral, the number of permitted branches and wall avoidance strength
+                whose randomized value determines how strongly movements are weighted by proximity to walls. This randomization means that each run will be shaped slightly differently.
+            </li>
+        </ul>
+
+        <p class="objTitle">Generative Pattern 2</p>
+        <div class="figures">
+            <figure class="fig square">
+                <div class="sketch"><iframe src="https://editor.p5js.org/NealMarcLevendel/full/2PHVUBc0b" title="Generative Pattern 2 (p5.js sketch)" loading="lazy"></iframe></div>
+                <figcaption>Generative Pattern 2, p5.js sketch</figcaption>
+            </figure>
+        </div>
+        <ul class="descr">
+            <li>A series of circles bouncing against each other. When two circles hit one another, they exchange velocities and each is set to an average of both colors. Some circles change color every step.</li>
+            <li>
+                Parameters include the radius of the circles, speed scaling (multiplier of speed on each bounce), and velocity. The initial velocity of each circle is randomized but capped so that each circle has its own trajectory that creates diverse movement.
+            </li>
+        </ul>
+
+        <p class="objTitle">Generative Pattern 3</p>
+        <div class="figures">
+            <figure class="fig square">
+                <div class="sketch"><iframe src="https://editor.p5js.org/NealMarcLevendel/full/V3OU-nB3m" title="Generative Pattern 3 (p5.js sketch)" loading="lazy"></iframe></div>
+                <figcaption>Generative Pattern 3, p5.js sketch</figcaption>
+            </figure>
+        </div>
+        <ul class="descr">
+            <li>A ball bouncing against walls, leaving behind a trail.</li>
+            <li>Parameters include the initial position in x and y, the initial velocity in vx and vy, and the radius of the ball. vx and vy are randomized to create different trail patterns on each run.</li>
+        </ul>
 
         <hr>
         <table class="navigation">

@@ -43,6 +43,26 @@ h2 {
     font-weight: 500;
     font-variant: small-caps;
 }
+/* Subtitle for an individual object inside a section (e.g. a painting, building or film) */
+.objTitle {
+    margin: 2em 0 0.8em;
+    text-align: center;
+    font-family: "EB Garamond", serif;
+    font-size: 19px;
+    font-style: italic;
+    font-weight: 500;
+    line-height: 1.3;
+}
+.objTitle span {
+    display: block;
+    margin-top: 2px;
+    font-size: 14px;
+    font-style: normal;
+    font-variant: small-caps;
+    letter-spacing: 0.04em;
+    color: #666;
+}
+
 .descr {
     /* text-indent: 2em; */
     font-family: "EB Garamond", serif;
@@ -106,6 +126,10 @@ ul.descr li {
     width: 100%;
     max-width: 560px;
 }
+.fig.square {
+    width: 480px;
+    max-width: 100%;
+}
 .titleFig {
     max-width: 700px;
     margin: 0 0 20px;
@@ -120,6 +144,24 @@ ul.descr li {
     aspect-ratio: 16 / 9;
     border: 0;
     display: block;
+}
+/* p5.js sketches are a fixed 800x800: draw at full size, scale down to fit (no scrollbars) */
+.fig.square .sketch {
+    width: 480px;
+    height: 480px;
+    overflow: hidden;
+}
+.fig.square .sketch iframe {
+    width: 800px;
+    height: 800px;
+    aspect-ratio: auto;
+    transform: scale(0.6);
+    transform-origin: 0 0;
+}
+@media (max-width: 540px) {
+    .fig.square { width: 300px; }
+    .fig.square .sketch { width: 300px; height: 300px; }
+    .fig.square .sketch iframe { transform: scale(0.375); }
 }
 .fig figcaption,
 .titleFig figcaption {
